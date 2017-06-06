@@ -4,6 +4,7 @@
 - [get_date_from_post](https://github.com/keesiemeijer/post-type-calendar/wiki/_new#function-get_date_from_post)
 
 Use these functions in your theme templates to display the calendar. It's recommended you create a [child theme](https://codex.wordpress.org/Child_Themes) first.
+
 ---
 ### Function: get_calendar
 
