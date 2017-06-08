@@ -33,8 +33,8 @@ $args = array(
 
 $calendar_posts = get_posts( $args );
 
-// display calendar and link to posts
-echo \keesiemeijer\Post_Type_Calendar\get_calendar( $calendar_posts, array( 'linkto' => 'posts' ) );
+// display calendar and link post titles to date archives
+echo \keesiemeijer\Post_Type_Calendar\get_calendar( $calendar_posts, array( 'linkto' => 'date_archive' ) );
 ?>
 ```
 
