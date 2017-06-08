@@ -1,7 +1,7 @@
 ## Calendar Filters ##
 
-- [post_type_calendar_post_title](https://github.com/keesiemeijer/post-type-calendar/wiki/_new#filter-post_type_calendar_post_title)
-- [post_type_calendar_daily_html](https://github.com/keesiemeijer/post-type-calendar/wiki/_new#filter-post_type_calendar_daily_html)
+- [post_type_calendar_post_title](https://github.com/keesiemeijer/post-type-calendar/wiki/Filters#filter-post_type_calendar_post_title)
+- [post_type_calendar_daily_html](https://github.com/keesiemeijer/post-type-calendar/wiki/Filters#filter-post_type_calendar_daily_html)
 
 Use these filters in your theme's functions.php file. It's recommended you create a [child theme](https://codex.wordpress.org/Child_Themes) first.
 
