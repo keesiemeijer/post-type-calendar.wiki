@@ -19,7 +19,7 @@ Returns the calendar HTML.
 - ***array*** `$posts` - Array with post objects to show in the calendar. The year and month for the calendar is taken from the first post (post_date).
 - ***array*** | ***string*** `$args` - Optional calendar arguments
     - ***int*** `start_of_week` - Day to start on, 0-6 where 0 is Sunday.
-    - ***string*** `linkto` -  Link to date archives or posts. Accepts: `date_archives`, `posts` or empty string. Default: `date_archives`
+    - ***string*** `linkto` -  Link to date archives or posts. Accepts: `post`, `date_archive` or empty string. Default: `post`
     - ***string*** `day_names` - Type of weekday names. Accepts: 'abbreviation', 'weekday' or 'initial'. Default 'abbreviation'.
 
 #### Example
