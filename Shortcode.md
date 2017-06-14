@@ -40,7 +40,7 @@ Link post titles to posts or date archives. Accepts: post, date_archive or empty
 ```
 
 ### day_names
-Type of weekday names. Accepts: 'abbreviation', 'weekday' or 'initial'. Default `abbreviation`.
+Type of weekday names in the calendar header. Accepts: 'abbreviation', 'weekday' or 'initial'. Default `abbreviation`.
 ```
 [pt_calendar day_names="weekday"]
 ```
