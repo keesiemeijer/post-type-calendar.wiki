@@ -25,10 +25,10 @@ Returns the calendar HTML.
 #### Example
 ```php
 <?php
-// Get posts to show in calendar.
+// Get posts from June to show in calendar.
 $args = array(
 	'year'  => 2017,
-	'month' => 6,
+	'monthnum' => 6,
 );
 
 $calendar_posts = get_posts( $args );
