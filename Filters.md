@@ -2,6 +2,7 @@
 
 - [post_type_calendar_post_title](https://github.com/keesiemeijer/post-type-calendar/wiki/Filters#filter-post_type_calendar_post_title)
 - [post_type_calendar_daily_html](https://github.com/keesiemeijer/post-type-calendar/wiki/Filters#filter-post_type_calendar_daily_html)
+- [shortcode_atts_pt_calendar](https://github.com/keesiemeijer/post-type-calendar/wiki/Filters#filter-shortcode_atts_pt_calendar)
 
 Use these filters in your theme's functions.php file. It's recommended you create a [child theme](https://codex.wordpress.org/Child_Themes) first.
 
@@ -59,5 +60,29 @@ function filter_calendar_html( $html, $post, $args ) {
 	// Or change the HTML returned from this plugin
 
 	return $html;
+}
+```
+
+---
+### Filter: shortcode_atts_pt_calendar
+
+```php
+apply_filters( 'shortcode_atts_pt_calendar',  array $out, array $pairs, array $atts, string $shortcode );
+```
+- ***array***  $out       - The output array of shortcode attributes.
+- ***array***  $pairs     - The supported attributes and their defaults.
+- ***array***  $atts      - The user defined shortcode attributes.
+- ***string*** $shortcode - The shortcode name.
+
+With this [WordPress filter](https://developer.wordpress.org/reference/hooks/shortcode_atts_shortcode/) you can filter the shortcode attributes before display.
+
+Example to use the post type events for the shortcode:
+```php
+add_filter( "shortcode_atts_pt_calendar", 'calendar_post_type_events', 10, 4 );
+
+function calendar_post_type_events( $out, $pairs, $atts, $shortcode ) {
+	$out['post_type'] = 'events';
+
+	return $out;
 }
 ```
