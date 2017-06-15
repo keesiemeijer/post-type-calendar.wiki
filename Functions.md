@@ -1,7 +1,7 @@
 ## Calendar Functions ##
-- [get_calendar()](https://github.com/keesiemeijer/post-type-calendar/wiki/_new#function-get_calendar)
-- [get_current_calendar_date](https://github.com/keesiemeijer/post-type-calendar/wiki/_new#function-get_current_calendar_date)
-- [get_date_from_post](https://github.com/keesiemeijer/post-type-calendar/wiki/_new#function-get_date_from_post)
+- [get_calendar()](https://github.com/keesiemeijer/post-type-calendar/wiki/#function-get_calendar)
+- [get_current_calendar_date](https://github.com/keesiemeijer/post-type-calendar/wiki/#function-get_current_calendar_date)
+- [get_date_from_post](https://github.com/keesiemeijer/post-type-calendar/wiki/#function-get_date_from_post)
 
 Use these functions in your theme templates to display the calendar. It's recommended you create a [child theme](https://codex.wordpress.org/Child_Themes) first.
 
