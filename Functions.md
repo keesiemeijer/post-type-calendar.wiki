@@ -9,7 +9,7 @@ Use these functions in your theme templates to display the calendar. It's recomm
 ### Function: get_calendar
 
 ```php
-function get_calendar( $posts [, $args = '' ])
+function get_calendar( $posts = array(), $args = '' ])
 ```
 
 Returns the calendar HTML.
